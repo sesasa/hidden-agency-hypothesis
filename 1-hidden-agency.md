@@ -1,7 +1,7 @@
 # Hypothesis 1: Hidden Quantum-Level Agency as a Possible Foundation of Biological Self-Organization
 
 **Author:** [sesasa](https://github.com/sesasa)
-**First stated:** 29 October 2026 (developed in a conversation with ChatGPT 6)
+**First stated:** 29 October 2026 (developed through AI-assisted discussion)
 **Status:** speculative hypothesis. This is not a claim of proof.
 **Expanded in:** [Hypothesis 2: The Recursive Scaling of Intelligence](2-recursive-scaling.md)
 

@@ -3,7 +3,7 @@
 **Author:** [sesasa](https://github.com/sesasa)
 **Status:** speculative hypotheses. These are not claims of proof.
 
-Two linked hypotheses, developed in conversations with ChatGPT 6 in October 2026.
+Two linked speculative hypotheses, developed in October 2026.
 
 | | Hypothesis | First recorded |
 |---|---|---|
@@ -20,8 +20,8 @@ Parts of these ideas may already exist in philosophy, biology or astrobiology. T
 ## Contributors
 
 - [sesasa](https://github.com/sesasa): originated both hypotheses, the civilization analogy and the idea of consciousness as a scaling step
-- ChatGPT 6 (OpenAI): helped develop both hypotheses through discussion, including the open questions and possible tests
+- AI-assisted discussion helped refine the hypotheses, open questions and possible tests.
 
 ## Cite
 
-> sesasa (2026). *Hidden Agency and the Recursive Scaling of Intelligence.* https://github.com/sesasa/hidden-agency-recursive-scaling
+> sesasa (2026). *Hidden Agency and the Recursive Scaling of Intelligence.* https://github.com/sesasa/hidden-agency-hypothesis

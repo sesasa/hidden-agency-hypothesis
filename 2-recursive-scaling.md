@@ -1,7 +1,7 @@
 # Hypothesis 2: The Recursive Scaling of Intelligence
 
 **Author:** [sesasa](https://github.com/sesasa)
-**First recorded:** 30 October 2026 (developed in a conversation with ChatGPT 6)
+**First recorded:** 30 October 2026 (developed through AI-assisted discussion)
 **Status:** speculative hypothesis. This is not a claim of proof.
 **Expands:** [Hypothesis 1: Hidden Quantum-Level Agency](1-hidden-agency.md)
 
